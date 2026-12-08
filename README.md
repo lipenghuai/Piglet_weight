@@ -108,7 +108,6 @@ Required and optional variables:
 | `PIGLET_CAMERA_PORT` | RTSP port |
 | `PIGLET_CAMERA_CHANNEL` | RTSP channel |
 
-Do not commit real camera credentials. Keep them in your shell environment or a private `.env` file.
 
 Example:
 
